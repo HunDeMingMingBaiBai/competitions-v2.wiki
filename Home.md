@@ -10,8 +10,8 @@ Welcome to the competitions-v2 wiki!
 
 ## 导航菜单栏
 * benchmarks
-> Management
-> Public
+ * Management
+ * Public
 * Resource
 * Queue Management
 * 账号权限
